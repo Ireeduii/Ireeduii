@@ -1,77 +1,33 @@
+## Hi, I'm Ireedui
 
-<div align="center">
+Software developer from Mongolia. I mostly build web apps with Next.js and TypeScript, and lately I've been playing around with 3D stuff on the web too.
 
-# Hey, I'm Ireedui 👋
+Still learning a lot, so most of my repos are things I built to figure something out.
 
-**Software Developer from Mongolia 🇲🇳**
+### Some things I've made
 
-I enjoy building web applications, solving problems, and learning new things along the way.
+- [employee-teambuilder](https://github.com/Ireeduii/employee-teambuilder) - dashboard for mapping employee skills and managing teams. Next.js, Prisma, Clerk ([live](https://employee-teambuilder.vercel.app))
+- [issue-reporter](https://github.com/Ireeduii/issue-reporter) - people in Ulaanbaatar can report local problems with a photo and location, admins handle them ([live](https://issue-reporter-nu.vercel.app))
+- [code-vault](https://github.com/Ireeduii/code-vault) - save and search code snippets, uses Gemini to explain them. Next.js, PostgreSQL, Prisma
+- [zoloo-shop](https://github.com/Ireeduii/zoloo-shop) - online shop, Next.js + Prisma
+- [food-client](https://github.com/Ireeduii/food-client) / [food-be](https://github.com/Ireeduii/food-be) / [food-fe-admin](https://github.com/Ireeduii/food-fe-admin) - food delivery app split into client, admin and backend
+- [solar-system](https://github.com/Ireeduii/solar-system) - solar system animation in plain CSS
+- [portfolio](https://github.com/Ireeduii/portfolio) - my first portfolio, in Mongolian ([live](https://portfolio-fawn-pi-67.vercel.app))
 
-[LinkedIn](https://linkedin.com/in/batireedui-erkhemzaya-6898593b3) • [GitHub](https://github.com/Ireeduii) • [Email](mailto:batireeduierkhemzaya7@gmail.com)
+I also do problems in [leetcode-problems](https://github.com/Ireeduii/leetcode-problems) and I'm learning Go in [go-language](https://github.com/Ireeduii/go-language).
 
-</div>
+### What I use
 
----
+**Frontend:** JavaScript, TypeScript, React, Next.js, Tailwind CSS
 
-### About me
+**Backend:** Node.js, Express, GraphQL, PostgreSQL, MongoDB, Prisma
 
-I'm a developer who enjoys working on both frontend and backend.
+**Other:** Git, Linux, Nginx, Vercel, a bit of Go and PHP
 
-I like building clean, simple interfaces and figuring out how everything works behind the scenes, from APIs and databases to deployment.
+### Right now
 
-I'm still learning, improving my code, and exploring different ways to build better applications.
+Trying to get better at backend architecture and database design, setting up my own Linux server, and doing algorithms when I have time.
 
-- 💻 Working with JavaScript, TypeScript, React, and Next.js
-- 🛠️ Building backend APIs with Node.js and Express
-- 🗄️ Working with PostgreSQL, MongoDB, and Prisma
-- 🐧 Learning more about Linux servers and deployment
-- 🎨 Interested in UI design and web animations
-- ☕ Coffee, code, and debugging
+### Contact
 
-### Tech stack
-
-**Languages & Frontend**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-262626?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-262626?style=flat-square&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-262626?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-262626?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-262626?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-
-**Backend & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-262626?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-262626?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-262626?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-262626?style=flat-square&logo=mongodb&logoColor=47A248)
-![Prisma](https://img.shields.io/badge/Prisma-262626?style=flat-square&logo=prisma&logoColor=white)
-
-**Tools & Deployment**
-
-![Git](https://img.shields.io/badge/Git-262626?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-262626?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-262626?style=flat-square&logo=linux&logoColor=FCC624)
-![Nginx](https://img.shields.io/badge/Nginx-262626?style=flat-square&logo=nginx&logoColor=009639)
-![VS Code](https://img.shields.io/badge/VS_Code-262626?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-
----
-
-### Currently learning
-
-- Writing cleaner and more maintainable code
-- Backend architecture and API development
-- Database design and optimization
-- Linux server management and deployment
-- Data structures and algorithms
-
----
-
-<div align="center">
-
-*Still learning. Still building.*
-
-**Feel free to connect!**
-
-[LinkedIn](https://linkedin.com/in/batireedui-erkhemzaya-6898593b3) • [Email](mailto:batireeduierkhemzaya7@gmail.com)
-
-</div>
+[LinkedIn](https://linkedin.com/in/batireedui-erkhemzaya-6898593b3) · [Email](mailto:batireeduierkhemzaya7@gmail.com)
