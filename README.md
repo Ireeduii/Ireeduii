@@ -1,119 +1,311 @@
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · ireeduii</sub></p>
-<h1>ireeduii</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>while (!succeeded) { tryAgain(); }
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00DBDE,50:8B5CF6,100:FC00FF&height=260&section=header&text=IREEDUII&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20Mobile%20Developer&descAlignY=60&descSize=20"/>
 
-Crafting full-stack web apps and interactive 3D graphics. Welcome to my digital playground!</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<a href="https://github.com/Ireeduii">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&multiline=false&width=650&lines=Hey+there!+Welcome+to+my+universe;Full-Stack+%26+Mobile+Developer;Building+Scalable+Digital+Experiences;Turning+Ideas+Into+Reality;Build.+Break.+Learn.+Repeat." alt="Typing SVG"/>
+</a>
 
-<p><a href="https://github.com/ireeduii">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/217687889?u=9b6ca49817e944f51707bc5783b2ce9d9961c99c&amp;v=4" width="180" alt="ireeduii GitHub avatar" />
-</td>
-</tr>
-</table>
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LOCATION-MONGOLIA-22D3EE?style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=Ireeduii&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
+## 🌌 About Me
+
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+```typescript
+const ireeduii = {
+  role: "Full-Stack & Mobile Developer",
+  location: "Ulaanbaatar, Mongolia 🇲🇳",
+
+  languages: [
+    "Go", "PHP", "TypeScript",
+    "JavaScript", "Dart", "SQL"
+  ],
+
+  frontend: ["Vue.js", "HTML5", "CSS3"],
+  mobile: ["Flutter", "Android", "iOS"],
+  backend: ["Golang", "PHP", "REST API"],
+
+  interests: [
+    "AI & Automation",
+    "Creative Web Experiences",
+    "3D & Motion Design",
+    "Scalable Architecture"
+  ],
+
+  mindset: "Never stop learning."
+};
+```
+
+I build digital products that combine clean engineering,
+creative design, and real-world functionality.
+
+From backend architecture to interactive interfaces,
+I enjoy turning complex problems into simple experiences.
+
+<br clear="both"/>
+
+---
+
+## ⚡ My Technology Universe
+
+<div align="center">
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=vue,ts,js,html,css&theme=dark"/>
+
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=go,php,graphql&theme=dark"/>
+
+### 📱 Mobile Development
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark"/>
+
+### 🛠️ Development & Deployment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman&theme=dark"/>
+
+### 🧠 AI-Powered Development
+
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Codex-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Automation-8B5CF6?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 🚀 What I Build
+
+<table align="center">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · JavaScript · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>41 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1,110 contributions · 109 active days</p></td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
-<p><sub>while (!succeeded) { tryAgain(); }
+### 🌐 Full-Stack Applications
 
-Crafting full-stack web apps and interactive 3D graphics. Welcome to my digital playground!</sub></p>
+Modern, responsive web applications with scalable backend systems and intuitive user experiences.
 
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>41</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1,110</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ireeduii"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ireeduii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217687889%3Fu%3D9b6ca49817e944f51707bc5783b2ce9d9961c99c%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=ireeduii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217687889%3Fu%3D9b6ca49817e944f51707bc5783b2ce9d9961c99c%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="ireeduii GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ireeduii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217687889%3Fu%3D9b6ca49817e944f51707bc5783b2ce9d9961c99c%26v%3D4&repos=ireeduii%2Fcode-vault%2Cireeduii%2Fgraphql%2Cireeduii%2Fissue-reporter%2Cireeduii%2Fmood-tracking-app&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=ireeduii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217687889%3Fu%3D9b6ca49817e944f51707bc5783b2ce9d9961c99c%26v%3D4&repos=ireeduii%2Fcode-vault%2Cireeduii%2Fgraphql%2Cireeduii%2Fissue-reporter%2Cireeduii%2Fmood-tracking-app&v=recruiter-projects-1&mode=dark" width="100%" alt="ireeduii selected projects" />
-</picture>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Ireeduii/code-vault">code-vault</a></h3>
-<p>A modern developer tool to save, organize, and search code snippets and solutions with AI.</p>
-<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Ireeduii/code-vault">Read the repository →</a></p>
+<td width="50%" valign="top">
+
+### 📱 Mobile Applications
+
+Cross-platform mobile experiences for Android and iOS using Flutter and Dart.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 💳 Payment Integrations
+
+Payment gateways, transaction processing, webhooks, digital receipts and API integrations.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI & Automation
+
+AI-powered tools, intelligent workflows and automation for real-world problems.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Creative Web Experiences
+
+Modern interfaces, motion design, immersive visuals and interactive web experiences.
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Backend & Deployment
+
+REST APIs, database operations, server-side architecture and production deployments.
+
 </td>
 </tr>
 </table>
 
-<table width="100%">
+<div align="center">
+
+<img src="https://img.shields.io/badge/QPay-00B4D8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Bonum-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/eBarimt-10B981?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/REST%20API-F97316?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Webhooks-EC4899?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SQL-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway"/>
+<img src="https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white"/>
+
+</div>
+
+---
+
+## 🪐 Featured Projects
+
+<div align="center">
+
+<table>
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Ireeduii/graphql">graphql</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Ireeduii/issue-reporter">issue-reporter</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Ireeduii/mood-tracking-app">mood-tracking-app</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="50%">
+
+<h3>💻 Code Vault</h3>
+
+<p>A modern developer tool to save, organize and search code snippets with AI.</p>
+
+<a href="https://github.com/Ireeduii/code-vault">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-8B5CF6?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%">
+
+<h3>🔮 GraphQL</h3>
+
+<p>Exploring GraphQL and modern API development.</p>
+
+<a href="https://github.com/Ireeduii/graphql">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-E10098?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+<h3>🐛 Issue Reporter</h3>
+
+<p>A project focused on issue reporting.</p>
+
+<a href="https://github.com/Ireeduii/issue-reporter">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-22D3EE?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
+<td width="50%">
+
+<h3>🌱 Mood Tracking App</h3>
+
+<p>A project focused on mood tracking and personal well-being.</p>
+
+<a href="https://github.com/Ireeduii/mood-tracking-app">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-10B981?style=for-the-badge&logo=github"/>
+</a>
+
+</td>
 </tr>
 </table>
 
-<h2>Technical toolkit</h2>
+</div>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ireeduii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217687889%3Fu%3D9b6ca49817e944f51707bc5783b2ce9d9961c99c%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=ireeduii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217687889%3Fu%3D9b6ca49817e944f51707bc5783b2ce9d9961c99c%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="ireeduii technology stack" />
-</picture>
-</p>
+---
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>64% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>26% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>PHP</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
+## 📊 GitHub Analytics
 
-<h2>Consistency signal</h2>
+<div align="center">
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ireeduii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217687889%3Fu%3D9b6ca49817e944f51707bc5783b2ce9d9961c99c%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=ireeduii&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F217687889%3Fu%3D9b6ca49817e944f51707bc5783b2ce9d9961c99c%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="ireeduii contribution activity" />
-</picture>
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ireeduii&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=FFFFFF&rank_icon=github"/>
 
-<hr />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ireeduii&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=EC4899&currStreakLabel=22D3EE"/>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/ireeduii">GitHub</a></td>
-</tr>
-</table>
+<br/><br/>
 
-<p align="center"><sub>ireeduii · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ireeduii">GitSkins</a></sub></p>
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ireeduii&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&langs_count=8"/>
+
+</div>
+
+---
+
+## 🌐 Contribution Universe
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ireeduii&bg_color=0D1117&color=A78BFA&line=22D3EE&point=EC4899&area=true&hide_border=true&custom_title=My%20Coding%20Journey"/>
+
+</div>
+
+---
+
+## 🧬 Development Philosophy
+
+<div align="center">
+
+```mermaid
+graph LR
+    A["💡 Idea"] --> B["🎨 Design"]
+    B --> C["💻 Code"]
+    C --> D["🧪 Test"]
+    D --> E["🚀 Deploy"]
+    E --> F["📈 Improve"]
+    F --> A
+
+    style A fill:#8B5CF6,color:#fff,stroke:#8B5CF6
+    style B fill:#EC4899,color:#fff,stroke:#EC4899
+    style C fill:#2563EB,color:#fff,stroke:#2563EB
+    style D fill:#0891B2,color:#fff,stroke:#0891B2
+    style E fill:#059669,color:#fff,stroke:#059669
+    style F fill:#EA580C,color:#fff,stroke:#EA580C
+```
+
+</div>
+
+---
+
+## 💭 My Developer Mindset
+
+<div align="center">
+
+```go
+package main
+
+func main() {
+    for !succeeded() {
+        learn()
+        build()
+        improve()
+        tryAgain()
+    }
+}
+```
+
+**Every bug is a lesson. Every project is an opportunity.**
+
+**The best code is the code that makes a difference.**
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Ireeduii">
+<img src="https://img.shields.io/badge/GitHub-Let's%20Connect-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Always+learning.+Always+building.;See+you+in+the+next+commit."/>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FC00FF,50:8B5CF6,100:00DBDE&height=150&section=footer"/>
+
+</div>
